@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Package tracking REST API supporting 3,300+ global carriers for real-time shipment tracking, status updates, and delivery notifications via webhook push mechanism.
+17TRACK provides a global package tracking service that supports over 3,300 carriers worldwide, offering real-time shipment status, detailed tracking history, and webhook notifications for developers to integrate tracking into applications. The platform delivers accurate, up-to-date delivery information, multi-language support, and a user-friendly API designed for e‑commerce, logistics, and mobile apps.
 
 **Areas:** Shipping · Package Tracking · Logistics · Carrier · Delivery · Webhook
 
@@ -87,10 +87,17 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [17TRACK Agentic Access](https://apis.io/agentic-access/17track/17track-agentic-access/)
 
-#### JSON Schema (7)
+#### JSON Schema (14)
 
 The data models the API reads and writes.
 
+- [BatchResponse](https://apis.io/schemas/17track/17track-batch-response/)
+- [ChangeCarrierRequest](https://apis.io/schemas/17track/17track-change-carrier-request/)
+- [ChangeInfoRequest](https://apis.io/schemas/17track/17track-change-info-request/)
+- [RegisterRequest](https://apis.io/schemas/17track/17track-register-request/)
+- [TrackInfoResponse](https://apis.io/schemas/17track/17track-track-info-response/)
+- [TrackListRequest](https://apis.io/schemas/17track/17track-track-list-request/)
+- [TrackNumberRequest](https://apis.io/schemas/17track/17track-track-number-request/)
 - [BatchResponse](https://apis.io/schemas/17track/BatchResponse/)
 - [ChangeCarrierRequest](https://apis.io/schemas/17track/ChangeCarrierRequest/)
 - [ChangeInfoRequest](https://apis.io/schemas/17track/ChangeInfoRequest/)
@@ -99,10 +106,11 @@ The data models the API reads and writes.
 - [TrackListRequest](https://apis.io/schemas/17track/TrackListRequest/)
 - [TrackNumberRequest](https://apis.io/schemas/17track/TrackNumberRequest/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [17Track Context](https://apis.io/jsonld/17track/17track-context/)
 - [Api Context](https://apis.io/jsonld/17track/api/)
 - [context Context](https://apis.io/jsonld/17track/context/)
 
@@ -122,11 +130,12 @@ Postman and Open Collection request collections.
 - [17TRACK Tracking API](https://apis.io/collections/17track/open-17track-tracking-api/)
 - [17TRACK Tracking Webhooks API](https://apis.io/collections/17track/open-17track-webhooks-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [17TRACK — jsonschema rules](https://apis.io/rules/17track/17track-jsonschema-spectral-rules/)
+- [17TRACK API Rules](https://apis.io/rules/17track/17track-rules/)
 
 #### Security (2)
 
@@ -135,10 +144,11 @@ Authentication, trust centre, and vulnerability disclosure.
 - [17TRACK Authentication](https://apis.io/security/17track/17track-authentication/)
 - [17TRACK Domain Security](https://apis.io/security/17track/17track-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
+- [17TRACK Plans Pricing](https://apis.io/plans/17track/17track-plans-pricing/)
 - [Plans](https://apis.io/plans/17track/plans/)
 
 #### Rate limits (1)
@@ -161,23 +171,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://asset.17track.net/api/document/v1_en/index.html)
 - [Pricing](https://www.17track.net/en/api)
 - [Blog](https://www.17track.net/en/blog)
-- [Terms of service](https://www.17track.net/en/terms)
-- [Privacy policy](https://www.17track.net/en/privacy)
+- [Privacy policy](https://www.17track.net/en/about/privacy)
+- [GitHub](https://github.com/17TRACK)
 
 ## API Evangelist rating
 
-**Kin Score 30.8** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 32.0** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
+| Discoverability | 57.1 |
 | Contract quality | 58.9 |
 | Contract governance | 9.8 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 25.5 |
+| Access clarity | 31.6 |
 
-**Agent readiness 29.0** — agent-ready
+**Agent readiness 23.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -187,7 +197,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
+| Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -202,12 +212,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 9.2** — Telecommunications
+**Regulatory alignment 14.2** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/17track/](https://apis.io/providers/17track/).
 
